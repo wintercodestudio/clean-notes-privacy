@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clean Notes · Chính sách quyền riêng tư</title>
+<style>
+  :root { --paper: #FFFAF3; --ink: #231C15; --soft: #6B6257; --accent: #C0392B; }
+  body { background: var(--paper); color: var(--ink); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; margin: 0; }
+  main { max-width: 42rem; margin: 0 auto; padding: 2rem 1rem 4rem; }
+  h1 { font-size: 2rem; margin: 0 0 .25rem; }
+  h2 { font-size: 1.2rem; margin: 2rem 0 .5rem; color: var(--accent); }
+  .meta { color: var(--soft); margin: 0 0 1.5rem; }
+  .table { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { text-align: left; vertical-align: top; padding: .5rem .75rem .5rem 0; border-bottom: 1px solid #E6DACA; }
+  hr { border: 0; border-top: 2px solid var(--ink); opacity: .2; margin: 3rem 0; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+<p><a href="#en" lang="en">English version below</a></p>
+<h1>Chính sách quyền riêng tư</h1>
+<p class="meta">Ứng dụng <strong>Clean Notes</strong> · Cập nhật ngày 28/12/2026</p>
+
+<p>Clean Notes là ứng dụng ghi chú do Winter Studio, một nhà phát triển độc lập, làm. Ứng dụng miễn phí, không có quảng cáo, và có gói Pro mua một lần. Chính sách này nói rõ ứng dụng dùng dữ liệu gì và bạn có những lựa chọn nào.</p>
+
+<h2>Tóm tắt</h2>
+<ul>
+  <li>Không cần tài khoản. Chúng tôi không có máy chủ và không nhận ghi chú của bạn.</li>
+  <li>Ghi chú, bản ghi âm, hình vẽ và ảnh quét nằm trên máy của bạn. Chữ trong ghi chú rời ứng dụng khi bạn xuất, chia sẻ hoặc sao lưu.</li>
+  <li>Khi bạn dùng Nói thành chữ, giọng nói có thể được gửi tới dịch vụ giọng nói của máy, thường là Google hoặc Apple.</li>
+  <li>Google ML Kit, dùng để nhận dạng chữ, gửi cho Google dữ liệu kỹ thuật về máy và ứng dụng, không gửi ghi chú của bạn.</li>
+</ul>
+
+<h2>Dữ liệu lưu trên máy của bạn</h2>
+<p>Ứng dụng lưu trên máy: tiêu đề, nội dung, thẻ, màu và thời gian của ghi chú, giờ nhắc nhở, bản ghi âm, hình vẽ, ảnh quét, phần chữ nhận dạng được từ chúng, cài đặt giao diện và trạng thái gói Pro. Tiêu đề và đoạn xem trước của ghi chú đã ghim được chép sang tiện ích màn hình chính. Ghi chú thường không được ứng dụng mã hoá thêm; mức bảo vệ phụ thuộc vào khoá màn hình và cài đặt của máy.</p>
+
+<h2>Ghi chú đã khoá</h2>
+<p>Khi bạn khoá một ghi chú, nội dung và các tệp đính kèm của nó được mã hoá trên máy. Tiêu đề và thẻ không được mã hoá, vẫn hiện trong danh sách và khi tìm kiếm. Chúng tôi không biết và không lấy lại được cụm mật khẩu của bạn. Sau khi bạn đã nhập cụm mật khẩu, khoá giải mã được giữ trong kho bảo mật của máy, và vân tay, khuôn mặt hoặc mã khoá màn hình có thể mở ghi chú đã khoá. Hệ điều hành thực hiện việc kiểm tra; ứng dụng không nhận dữ liệu sinh trắc học.</p>
+
+<h2>Nói thành chữ</h2>
+<p>Khi bạn bật Nói thành chữ, âm thanh từ micro được chuyển cho dịch vụ nhận dạng giọng nói của máy (Apple trên iPhone và iPad; trên Android là dịch vụ được đặt trên máy, thường là Google). Dịch vụ này có thể gửi âm thanh về máy chủ của họ để xử lý theo chính sách riêng của họ. Clean Notes không giữ lại âm thanh này. Bản ghi tạo bằng nút Ghi âm thì khác: chúng được lưu và chép lời ngay trên máy.</p>
+
+<h2>Nhận dạng chữ (Google ML Kit)</h2>
+<p>Chữ viết tay và chữ trong ảnh quét được nhận dạng ngay trên máy bằng Google ML Kit. Bộ công cụ này gửi cho Google thông tin về máy và ứng dụng, mã nhận dạng theo lần cài đặt hoặc của thiết bị, ngôn ngữ đã chọn, số liệu hiệu năng, sự kiện sử dụng và mã lỗi, để chẩn đoán và thống kê. Dữ liệu này được mã hoá khi truyền và không gồm nội dung ghi chú. Xem <a href="https://developers.google.com/ml-kit/android-data-disclosure">trang công bố dữ liệu của ML Kit cho Android</a>, <a href="https://developers.google.com/ml-kit/ios-data-disclosure">cho iOS</a> và <a href="https://policies.google.com/privacy">chính sách của Google</a>.</p>
+
+<h2>Tải mô hình</h2>
+<p>Chép lời bản ghi âm và trợ lý viết chạy ngay trên máy, nhưng cần tải mô hình về trước. Việc tải chỉ bắt đầu sau khi bạn bấm. Tệp được tải từ Hugging Face; như mọi lượt tải trên mạng, họ thấy địa chỉ IP và loại phần mềm tải, còn ứng dụng không gửi ghi chú hay mã nhận dạng nào. Xem <a href="https://huggingface.co/privacy">chính sách của Hugging Face</a>. Mô hình nhận dạng chữ viết tay được tải qua Google.</p>
+
+<h2>Gói Pro (mua trong ứng dụng)</h2>
+<p>Google Play hoặc App Store xử lý việc thanh toán. Chúng tôi không nhận số thẻ hay thông tin thanh toán của bạn. Ứng dụng nhận mã sản phẩm, trạng thái và mã giao dịch từ cửa hàng, rồi báo lại cho cửa hàng là đã giao hàng. Trên máy chỉ lưu trạng thái đã mở Pro.</p>
+
+<h2>Nhắc nhở</h2>
+<p>Ứng dụng giao cho hệ điều hành giờ nhắc và một câu thông báo chung, không kèm tiêu đề hay nội dung ghi chú.</p>
+
+<h2>Xuất, chia sẻ và sao lưu</h2>
+<p>Bạn có thể chia sẻ ghi chú, xuất văn bản hoặc Markdown, hoặc tạo tệp sao lưu JSON. Chia sẻ một ghi chú sẽ gửi tiêu đề và nội dung. Tệp văn bản và Markdown chứa tiêu đề, nội dung, thẻ, không gồm ghi chú đã khoá và thùng rác. Bản sao lưu JSON gồm mọi ghi chú; nội dung ghi chú đã khoá vẫn được mã hoá, tiêu đề và thẻ thì không. Không tệp nào chứa bản ghi âm, hình vẽ hay ảnh quét. Sau khi bạn gửi tệp đi, nơi nhận quyết định việc lưu và xoá tệp đó.</p>
+
+<h2>Quyền truy cập</h2>
+<div class="table"><table>
+  <tr><th>Quyền</th><th>Dùng để</th></tr>
+  <tr><td>Micro (và Nhận dạng giọng nói trên iPhone, iPad)</td><td>Ghi âm và Nói thành chữ</td></tr>
+  <tr><td>Camera, Ảnh</td><td>Quét tài liệu vào ghi chú</td></tr>
+  <tr><td>Thông báo</td><td>Hiện nhắc nhở</td></tr>
+  <tr><td>Vân tay, khuôn mặt, mã khoá màn hình</td><td>Mở ghi chú đã khoá</td></tr>
+  <tr><td>Internet</td><td>Tải mô hình, mua Pro, dữ liệu kỹ thuật của ML Kit</td></tr>
+  <tr><td>Chạy khi khởi động máy (Android)</td><td>Đặt lại nhắc nhở sau khi máy khởi động lại</td></tr>
+</table></div>
+<p>Quyền nào cần bạn đồng ý thì ứng dụng chỉ hỏi khi bạn dùng tính năng đó. Bạn có thể từ chối và vẫn ghi chú bình thường.</p>
+
+<h2>Lưu giữ và xoá dữ liệu</h2>
+<ul>
+  <li>Ghi chú được giữ cho đến khi bạn xoá. Thùng rác không tự dọn: hãy chọn xoá vĩnh viễn để xoá hẳn.</li>
+  <li>Gỡ ứng dụng hoặc xoá dữ liệu ứng dụng sẽ xoá ghi chú trên máy. Trên Android, ứng dụng tắt sao lưu đám mây và chuyển sang máy mới, nên hãy giữ một tệp sao lưu nếu bạn cần khôi phục.</li>
+  <li>Trên iPhone và iPad, bản sao lưu của máy (iCloud hoặc máy tính) có thể gồm dữ liệu của ứng dụng.</li>
+  <li>Chúng tôi không giữ dữ liệu nào của bạn trên máy chủ nên không có gì để xoá ở phía chúng tôi. Dữ liệu do Google, Apple hoặc Hugging Face nhận thì theo chính sách của họ.</li>
+</ul>
+
+<h2>Những gì chúng tôi không làm</h2>
+<p>Không quảng cáo, không bán dữ liệu, và không có công cụ thống kê hay báo cáo sự cố của riêng chúng tôi.</p>
+
+<h2>Trẻ em</h2>
+<p>Clean Notes dành cho người từ 13 tuổi và không nhắm tới trẻ em.</p>
+
+<h2>Thay đổi chính sách</h2>
+<p>Khi chính sách thay đổi, chúng tôi cập nhật trang này và ngày ở đầu trang.</p>
+
+<h2>Liên hệ</h2>
+<p>Winter Studio · Email: <a href="mailto:winterspeeddev@gmail.com">winterspeeddev@gmail.com</a></p>
+
+<hr>
+
+<div lang="en" id="en">
+<h1>Privacy Policy</h1>
+<p class="meta"><strong>Clean Notes</strong> app · Last updated December 28, 2026</p>
+
+<p>Clean Notes is a notes app made by Winter Studio, an independent developer. The app is free, has no ads, and offers a one-time Pro purchase. This policy explains what data the app uses and what choices you have.</p>
+
+<h2>Summary</h2>
+<ul>
+  <li>No account is needed. We have no server and do not receive your notes.</li>
+  <li>Your notes, recordings, drawings and scans are stored on your device. Note text leaves the app when you export, share or back up.</li>
+  <li>When you use Dictate, your speech may be sent to your device's speech service, usually Google or Apple.</li>
+  <li>Google ML Kit, used to recognise text, sends Google technical data about the device and the app, not your notes.</li>
+</ul>
+
+<h2>Data stored on your device</h2>
+<p>The app stores on your device: the title, text, tags, colour and time of your notes, reminder times, recordings, drawings, scans, the text recognised from them, your display settings and whether Pro is active. A pinned note's title and preview are copied to the home screen widget. The app does not add its own encryption to ordinary notes; how well they are protected depends on your screen lock and device settings.</p>
+
+<h2>Locked notes</h2>
+<p>When you lock a note, its text and attachments are encrypted on your device. Its title and tags are not encrypted and still appear in lists and search. We do not know your passphrase and cannot recover it. After you have used your passphrase, the key is kept in the device's secure storage, and your fingerprint, face or screen-lock code can open locked notes. The operating system does these checks; the app never receives biometric data.</p>
+
+<h2>Dictation</h2>
+<p>When you turn on Dictate, sound from the microphone goes to your device's speech recognition service (Apple on iPhone and iPad; on Android the service set on your phone, often Google). That service may send the audio to its own servers and handles it under its own policy. Clean Notes does not keep this audio. Recordings made with Record are different: they are stored and turned into text on your device.</p>
+
+<h2>Text recognition (Google ML Kit)</h2>
+<p>Handwriting and text in scans are recognised on your device with Google ML Kit. It sends Google information about the device and the app, per-installation or device identifiers, the chosen language, performance figures, usage events and error codes, for diagnostics and usage analytics. This data is encrypted in transit and does not include your notes. See the <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure for Android</a>, <a href="https://developers.google.com/ml-kit/ios-data-disclosure">for iOS</a> and <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
+
+<h2>Model downloads</h2>
+<p>Audio transcription and the writing assistant run on your device but need a model download first. A download starts only after you tap. The files come from Hugging Face; as with any download, it sees your IP address and the type of software used, and the app sends no notes or identifiers. See <a href="https://huggingface.co/privacy">Hugging Face's privacy policy</a>. The handwriting model is downloaded through Google.</p>
+
+<h2>Pro (in-app purchase)</h2>
+<p>Google Play or the App Store handles payment. We never receive your card number or payment details. The app gets the product ID, status and transaction token from the store, then tells the store that the purchase was delivered. Only the fact that Pro is unlocked is saved on your device.</p>
+
+<h2>Reminders</h2>
+<p>The app gives the operating system the reminder time and a generic message, without the note's title or text.</p>
+
+<h2>Export, sharing and backup</h2>
+<p>You can share a note, export text or Markdown, or create a JSON backup file. Sharing one note sends its title and text. Text and Markdown exports contain titles, text and tags, without locked notes or the trash. A JSON backup includes all notes; the text of locked notes stays encrypted, their titles and tags do not. None of these include recordings, drawings or scans. Once you send a file, the place you sent it to controls how it is kept and deleted.</p>
+
+<h2>Permissions</h2>
+<div class="table"><table>
+  <tr><th>Permission</th><th>Used for</th></tr>
+  <tr><td>Microphone (and Speech Recognition on iPhone and iPad)</td><td>Recording and Dictate</td></tr>
+  <tr><td>Camera, Photos</td><td>Scanning documents into notes</td></tr>
+  <tr><td>Notifications</td><td>Showing reminders</td></tr>
+  <tr><td>Fingerprint, face, screen-lock code</td><td>Opening locked notes</td></tr>
+  <tr><td>Internet</td><td>Model downloads, buying Pro, ML Kit technical data</td></tr>
+  <tr><td>Run at start-up (Android)</td><td>Setting reminders again after a restart</td></tr>
+</table></div>
+<p>Where a permission needs your consent, the app asks only when you use that feature. You can say no and still write notes.</p>
+
+<h2>Keeping and deleting data</h2>
+<ul>
+  <li>Notes are kept until you delete them. The trash is not emptied automatically: choose delete forever to remove a note for good.</li>
+  <li>Uninstalling the app or clearing its data removes the notes from your device. On Android the app turns off cloud backup and transfer to a new device, so keep a backup file if you may need to restore.</li>
+  <li>On iPhone and iPad, your device backup (iCloud or computer) may include the app's data.</li>
+  <li>We hold none of your data on a server, so there is nothing for us to delete. Data received by Google, Apple or Hugging Face is covered by their policies.</li>
+</ul>
+
+<h2>What we do not do</h2>
+<p>No ads, no selling of data, and no analytics or crash reporting of our own.</p>
+
+<h2>Children</h2>
+<p>Clean Notes is for people aged 13 and over and is not aimed at children.</p>
+
+<h2>Changes</h2>
+<p>When this policy changes, we update this page and the date at the top.</p>
+
+<h2>Contact</h2>
+<p>Winter Studio · Email: <a href="mailto:winterspeeddev@gmail.com">winterspeeddev@gmail.com</a></p>
+</div>
+</main>
+</body>
+</html>
